@@ -1,6 +1,6 @@
 # LanGestLoc
 
-Property management app for a portfolio of commercial premises in Guinea.
+Property management app for a portfolio of commercial premises.
 
 The owner used to manage the whole portfolio on paper, and wanted to move off it, automate the follow-up and never lose track of a single transaction. With LanGestLoc:
 
